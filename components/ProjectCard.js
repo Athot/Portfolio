@@ -12,7 +12,7 @@ export default function ProjectCard({
       <p className="text-gray-400 text-sm leading-relaxed mb-4">
         {description}
       </p>
-
+      {/* <img src={"guitar.png"} /> */}
       {/* Tech stack */}
       <div className="flex flex-wrap gap-2 mb-6">
         {tech.map((item) => (
@@ -22,7 +22,7 @@ export default function ProjectCard({
           ></span>
         ))}
       </div>
-
+      {/* guitar.png */}
       {/* links */}
 
       <div className="flex gap-4">

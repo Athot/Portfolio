@@ -89,6 +89,47 @@ export default function Projects() {
       github: "https://github.com/Athot/portfolio-dashboard",
       live: "https://portfolio-dashboard-six-lake.vercel.app/",
     },
+
+    // indian classification dance
+    {
+      title: "Indian Classification Dance",
+      type: "website",
+      description:
+        "An AI-powered mobile application that classifies Indian classical dance forms from images using deep learning. This project combines mobile app development and computer vision to explore how artificial intelligence can help people identify and learn about India's rich cultural heritage.",
+      tech: [
+        "React",
+        "Vite",
+        "Tailwind CSS",
+        "Node.js",
+        "Express.js",
+        "Axios",
+        "Recharts",
+        "SheetJS (XLSX)",
+        "Yahoo Finance API",
+        "Cheerio",
+      ],
+      live: "https://lnkd.in/p/ddzVibQ8",
+    },
+    // freeshop
+
+    {
+      title: "FreeShop",
+      type: "website",
+      description:
+        "A full-stack e-commerce platform for purchasing fresh fruits and vegetables. Built with Java Spring Boot and React.js, the application features product management, user authentication, shopping cart functionality, customer reviews, and an admin dashboard. Developed as a hands-on project to strengthen backend development skills and explore real-world REST API integration, database management, and full-stack application development.",
+      tech: [
+        "Java",
+        "Spring Boot",
+        "Spring Data JPA",
+        "React",
+        "Vite",
+        "Tailwind CSS",
+        "Axios",
+        "MySQL",
+        "TiDB Cloud",
+      ],
+      live: "https://lnkd.in/p/dXTeJfHA",
+    },
   ];
 
   return (
