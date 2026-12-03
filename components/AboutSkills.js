@@ -50,6 +50,7 @@ export default function AboutSkills() {
               "REST APIs",
               "Vercel",
               "Java",
+              "Spring Boot",
               "Python",
               "FastAPI  ",
             ].map((skill) => (
